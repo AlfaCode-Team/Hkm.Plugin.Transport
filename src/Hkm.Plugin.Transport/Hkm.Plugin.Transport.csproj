@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    net.transport — accepting TCP connections and nothing else.
+    Base Class Library only: System.Net.Sockets and System.IO.Pipelines both ship
+    in the shared framework, so the zero-dependency rule holds without a cask.
+  -->
+  <PropertyGroup>
+    <RootNamespace>Hkm.Plugin.Transport</RootNamespace>
+    <AssemblyName>Hkm.Plugin.Transport</AssemblyName>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AlfacodeTeam.ServicePlatform.Kernel" Version="[$(HkmVersion)]" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="module.json" LogicalName="module.json" />
+  </ItemGroup>
+
+</Project>

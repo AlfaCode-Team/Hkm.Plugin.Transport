@@ -1,0 +1,24 @@
+{
+  "name": "transport",
+  "version": "1.0.0",
+  "solves": "net.transport",
+  "type": "module",
+
+  "description": "Accepts TCP connections and exposes each as a duplex pair of pipes. Knows no protocol.",
+
+  "requires": [],
+  "exposes": ["ITransportServer", "TransportOptions"],
+
+  "config": [
+    { "key": "TRANSPORT_HOST", "default": "127.0.0.1" },
+    { "key": "TRANSPORT_PORT", "type": "int", "default": 8080 },
+    { "key": "TRANSPORT_BACKLOG", "type": "int", "default": 512 },
+    { "key": "TRANSPORT_MAX_CONNECTIONS", "type": "int", "default": 0 },
+    { "key": "TRANSPORT_INPUT_HIGH_WATER", "type": "int", "default": 65536 },
+    { "key": "TRANSPORT_OUTPUT_HIGH_WATER", "type": "int", "default": 65536 },
+    { "key": "TRANSPORT_READ_SEGMENT", "type": "int", "default": 4096 },
+    { "key": "TRANSPORT_NO_DELAY", "type": "bool", "default": true },
+    { "key": "TRANSPORT_IDLE_TIMEOUT_SECONDS", "type": "int", "default": 120 },
+    { "key": "TRANSPORT_SHUTDOWN_TIMEOUT_SECONDS", "type": "int", "default": 10 }
+  ]
+}
